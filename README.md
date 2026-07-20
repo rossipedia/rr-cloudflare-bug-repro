@@ -38,4 +38,4 @@ However, the _server_ build itself will render the `HydrateFallback`, leading to
 
 This issue was originally [raised on the Discord server]() by user `louren.co`, and diagnosed with the help of Claude Code.
 
-`louren.co` shared two messages from the diagnostic, one explaining the analysis, and the other offering suggestions for a fix. Those suggestions directly informed/guided the fixes in this PR.
+`louren.co` shared two messages from the diagnostic, one explaining the [analysis](./analysis.md), and the other offering [suggestions](./suggestions.md) for a fix. Those suggestions directly informed/guided the fixes in this PR.
